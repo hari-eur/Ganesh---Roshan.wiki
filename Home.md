@@ -36,6 +36,13 @@ int main()
     return 0;
 }
 
+Output:
+a+b = 13
+a-b = 5
+a*b = 36
+a/b = 2
+a%b = 1
+
 // Working of increment and decrement operators
 #include <stdio.h>
 int main()
