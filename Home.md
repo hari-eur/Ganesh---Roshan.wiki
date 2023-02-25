@@ -36,7 +36,7 @@ int main()
     return 0;
 }
 
-Output: <br/><br/>
+Output: <br/>
 a+b = 13 <br/>
 a-b = 5 <br/>
 a*b = 36 <br/>
@@ -60,7 +60,7 @@ int main()
     return 0;
 }
 
-Output: <br/><br/>
+Output: <br/>
 ++a = 11 <br/>
 --b = 99 <br/>
 ++c = 11.5 <br/>
@@ -90,7 +90,7 @@ int main()
     return 0;
 }
 
-Output: <br/><br/>
+Output: <br/>
 c = 5 <br/>
 c = 10 <br/>
 c = 5 <br/>
@@ -122,7 +122,7 @@ int main()
     return 0;
 }
 
-Output: <br/><br/>
+Output: <br/>
 5 == 5 is 1 <br/>
 5 == 10 is 0 <br/>
 5 > 5 is 0 <br/>
@@ -164,7 +164,7 @@ int main()
     return 0;
 }
 
-Output: <br/><br/>
+Output: <br/>
 (a == b) && (c > b) is 1 <br/>
 (a == b) && (c < b) is 0 <br/>
 (a == b) || (c < b) is 1 <br/>
