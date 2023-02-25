@@ -15,6 +15,7 @@ Write a sample code for variable, keyword and constant and run it in git.
 Explain all the operators with sample code respectively. 
 
 Output of below C sample code: 
+
 // Working of arithmetic operators
 #include <stdio.h>
 int main()
